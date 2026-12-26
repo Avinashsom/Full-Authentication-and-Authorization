@@ -1,11 +1,14 @@
-import './App.css'
+import { RouterProvider } from "react-router"
+
+import { router } from "./auth.routes"
+import { AuthProvider } from "./features/auth/auth.context.jsx"
 
 function App() {
 
   return (
-    <>
-      <h1>Hello</h1>
-    </>
+    <AuthProvider>
+      <RouterProvider router={router} />
+    </AuthProvider>
   )
 }
 
